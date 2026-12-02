@@ -1,0 +1,117 @@
+report_id,cabin,area,date_posted,sailing_month,date_accessed,source_site,source_url,issue_category,sentiment,paraphrase
+VR000,E730,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2522292-ventura-e730-cabin/,noise,negative,Heavy bass from Havana below in the afternoon.
+VR001,E725,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2522292-ventura-e730-cabin/,noise,positive,Reports a quiet cabin.
+VR002,C605,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/,noise,negative,Very noisy; machinery-type noise near the cabin.
+VR003,C607,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/,noise,positive,Reports a quiet cabin.
+VR004,C629,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/,noise,mixed,Did not hear machinery noise; space opposite the cabin.
+VR005,C629,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/,smell,negative,"Cooking smells in port, possibly from a vent."
+VR006,B249,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/,noise,mixed,Only noise was the air conditioning.
+VR007,C605,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/page/2/,noise,negative,Describes severe machinery-type noise.
+VR008,A515,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/page/2/,noise,positive,Reports a quiet cabin.
+VR009,D401,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1375877-beware-of-quotengine-noisequot-on-ventura-midship/page/2/,noise,negative,Constant noise from a service area across the corridor.
+VR010,C752,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2411681-cabins-at-back-of-e-deck-on-ventura-and-azura/,noise,mixed,"Faint bass thumping at night, not disturbing."
+VR011,C752,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2411681-cabins-at-back-of-e-deck-on-ventura-and-azura/,vibration,negative,Thrusters shook the cabin early in the morning when docking.
+VR012,E721,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2411681-cabins-at-back-of-e-deck-on-ventura-and-azura/,noise,positive,Reports a quiet cabin.
+VR013,C751,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1364428-ventura-aft-cabins/,accessibility,positive,Says the suite door allows easy wheelchair access.
+VR014,E730,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2312478-cabins-above-havana-on-ventura/,noise,negative,Havana music below until 1am or later.
+VR015,E730,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2312478-cabins-above-havana-on-ventura/,vibration,negative,Night-time vibration from Havana rattled the wardrobe.
+VR016,E725,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2312478-cabins-above-havana-on-ventura/,noise,positive,Reports a quiet cabin.
+VR017,C519,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1163806-ventura-deck-advice-please/,noise,positive,Reports a quiet cabin.
+VR018,R259,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1163806-ventura-deck-advice-please/,noise,positive,Reports a quiet cabin.
+VR019,A536,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1163806-ventura-deck-advice-please/,noise,negative,"Loud machinery noise, worse lying down."
+VR020,B433,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1163806-ventura-deck-advice-please/,motion,positive,"Recommends the cabin for low motion, near midships lifts."
+VR021,B435,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1163806-ventura-deck-advice-please/,motion,positive,"Recommends the cabin for low motion, near midships lifts."
+VR022,,Waterside,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1163806-ventura-deck-advice-please/,vibration,mixed,"Felt slight vibration in Waterside, possibly the propellers."
+VR023,A750,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2622609-ventura-larger-balcony-cabins/,noise,positive,Reports a quiet cabin.
+VR024,E720,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/3127113-ventura-superior-deluxe/,noise,positive,Reports no noise from the venue below.
+VR025,E721,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/3127113-ventura-superior-deluxe/,noise,positive,Reports no noise from the venue below.
+VR026,D114,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/3127113-ventura-superior-deluxe/,other,negative,Says they disliked the cabin overall.
+VR027,E725,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2195491-cabin-for-3-on-ventura/,noise,positive,Reports a quiet cabin.
+VR028,E506,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1020946-help-needed-on-obstructed-cabin-aboard-ventura/,view,positive,"Clear, unobstructed view."
+VR029,E504,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1020946-help-needed-on-obstructed-cabin-aboard-ventura/,view,mixed,Lifeboat outside but still good light and views.
+VR030,L257,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2815221-how-is-my-ventura-cabin/,general (positive),positive,Liked the position; would stay there again.
+VR031,E728,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1842925-ventura-which-superior-deluxe-balcony-cabin/,noise,negative,Late-night Havana noise affects this cabin.
+VR032,E735,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1842925-ventura-which-superior-deluxe-balcony-cabin/,noise,positive,Reports a quiet cabin.
+VR033,,E deck starboard aft superior deluxe cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1842925-ventura-which-superior-deluxe-balcony-cabin/,noise,positive,Reports a quiet cabin.
+VR034,F314,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2166293-cabin-help/,noise,negative,Creaking walls and ceiling made sleep hard.
+VR035,F328,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2166293-cabin-help/,noise,positive,Reports no noise from the bar behind the cabin.
+VR036,F304,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2166293-cabin-help/,noise,mixed,Heard chairs moving in The Glass House above.
+VR037,F306,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2166293-cabin-help/,noise,mixed,Heard chairs moving in The Glass House above.
+VR038,A750,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/3072470-ventura-deck-14-suites/,noise,positive,Reports a quiet cabin.
+VR039,A751,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/3072470-ventura-deck-14-suites/,noise,positive,Reports a quiet cabin.
+VR040,E730,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1376620-worried-about-our-cabin/,noise,negative,"Havana disco noise below until 12.30am, sometimes 3am."
+VR041,E729,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1376620-worried-about-our-cabin/,noise,positive,Reports no noise from the venue below.
+VR042,E215,,,2015-05,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/504177,noise,negative,Thumping from the theatre below in the evening.
+VR043,P330,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1365541-p-deck-on-ventura/,noise,positive,Quiet apart from brief vacuuming overhead.
+VR044,P330,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1365541-p-deck-on-ventura/,noise,mixed,Heard footsteps overhead each evening.
+VR045,B431,,,2013-08,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/226553,noise,mixed,"Hears people on the stairs late, never disturbing."
+VR046,D114,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2776979-which-side-is-smoking-side/,smoke,negative,Smoke smell from a staff smoking area vent.
+VR047,,Forward cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1530190-oh-no-just-allocated-d123-on-ventura-forums-say-its-really-badwhat-to-do/,vibration,mixed,Some vibration forward when the bow thrusters run.
+VR048,C403,,,2018-07,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/627369,noise,negative,Loud banging from the lift shaft all night.
+VR049,R238,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1595730-ventura-cabin-choices-which-ones-are-best/,noise,positive,Reports a quiet cabin.
+VR050,R242,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1595730-ventura-cabin-choices-which-ones-are-best/,noise,positive,Reports a quiet cabin.
+VR051,A752,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2849952-ventura-suite-opinions/,general (positive),positive,Enjoyed the penthouse suite.
+VR052,B746,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1632709-ventura-cabin-b748-aft-anyone/,noise,positive,Reports a quiet cabin.
+VR053,A733,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1632709-ventura-cabin-b748-aft-anyone/,motion,mixed,"Quiet location, but felt rough seas strongly."
+VR054,E208,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2453752-e208-ventura-quick-review/,noise,negative,Theatre noise during rehearsals and shows; otherwise quiet.
+VR055,E208,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2453752-e208-ventura-quick-review/,view,mixed,"Restricted view, but between lifeboats so acceptable."
+VR056,,Atrium,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1968409-p-deck-on-ventura/,noise,mixed,Some Atrium music until about midnight.
+VR057,,Obstructed-view outside cabins (lifeboat),,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2153082-obstructed-cabins/,view,mixed,Lifeboats block the window but some view remains.
+VR058,231,,,,2026-11-25,malcolmoliver.wordpress.com,https://malcolmoliver.wordpress.com/pos-ventura-ship-review-2012-1st-draft/,view,mixed,Sea view cabin partly blocked by a lifeboat.
+VR059,C627,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1568893-ventura-balcony-cabins/,size,positive,Pleased with the extra-deep balcony.
+VR060,,E deck rear superior deluxe balcony cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1731706-what-is-it-like-on-e-deck/,noise,positive,Quiet; vibration only when the stern thruster runs.
+VR061,B749,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2886907-azura-cabin/,general (positive),positive,Enjoyed the aft cabin.
+VR062,,Metropolis,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2525891-venturas-metropolis-screen-post-refit/,other,negative,Says the Metropolis screen was out of action for months.
+VR063,,The Exchange,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/732993-the-ventura-maiden-report-18-april-2-may/,smoke,negative,Smoke from The Exchange smoking area spreads outside it.
+VR064,D330,,2013-03-10,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,size,positive,Says the room was a good size.
+VR065,D330,,2013-03-10,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,other,negative,Says the balcony was small and overlooked.
+VR066,A750,,2013-03-13,2013-02-22,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,mixed,Some noise when pool deck chairs are moved above.
+VR067,A750,,2013-03-13,2013-02-22,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,negative,Extraction fans audible on the balcony around the clock.
+VR068,A750,,2013-03-13,2013-02-22,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,smell,negative,Occasional cooking smells from the vents.
+VR069,A750,,2013-03-13,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,mixed,Vent noise blended with sea noise; acceptable.
+VR070,A533,,2013-08-09,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,negative,Constant rumbling at night in a mid inside cabin.
+VR071,F334,,2013-08-10,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,negative,Noise from The Exchange next door and creaking structure.
+VR072,F334,,2013-08-10,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,negative,A heavy corridor fire door banged at night.
+VR073,F314,,2013-10-14,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,negative,Constant creaking and occasional loud banging.
+VR074,D403,,2013-10-12,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,positive,Reports a quiet cabin.
+VR075,E731,,2015-11-14,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,mixed,Havana band audible below before 11.30pm.
+VR076,E731,,2015-11-14,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,motion,negative,Felt more movement than in a midships cabin.
+VR077,,C deck midships,2013-11-17,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?t=856,noise,positive,Reports a quiet cabin.
+VR078,P242,,2018-11-24,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?start=75&t=856,noise,mixed,Side thruster noise under the bed when docking.
+VR080,R401,,,2015-08,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/512661,noise,negative,Noise from the pool deck above late at night.
+VR081,R401,,,2015-08,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/512661,noise,negative,Noise from the deck above was intolerable.
+VR082,,Atrium,,2018-02,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/614494,noise,negative,Loud dance music in the Atrium during the day.
+VR083,,Atrium,,2020-02,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/680204,noise,negative,Atrium dance classes made the area noisy all day.
+VR084,,Deck 12 aft inside cabin,,2026-05,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/740604,noise,positive,Reports a quiet cabin.
+VR085,,C deck large balcony cabin,,2014-09,2026-11-25,Cruise Critic member review,https://www.cruisecritic.com/cruise/pando/ventura/reviews/263909,noise,positive,Reports a quiet cabin.
+VR086,,Forward cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2408734-bay-of-biscay/,motion,negative,Forward cabin; poor sleep due to motion at night.
+VR087,,Midships cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2408734-bay-of-biscay/,motion,positive,Glad to be midships for motion.
+VR088,A750,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1654411-which-suite-is-best-on-ventura-azura/,noise,positive,Reports no noise from the pool deck above.
+VR089,,Riviera deck starboard aft balcony cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2588397-riviera-inside-location/,general (positive),positive,Recommends starboard aft balcony cabins on Riviera Deck.
+VR090,,E deck starboard cabins above entertainment venue,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2984744-ventura-balconies/,noise,positive,Reports no noise from the venue below.
+VR091,L250,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2126567-ventura-lido-balcony-cabins/,general (positive),positive,Liked the cabin enough to book it twice.
+VR092,R407,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2373303-ventura-cabin/,noise,positive,Reports a quiet cabin.
+VR093,R259,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/907675-advice-on-our-cabin-please/,noise,positive,Reports a quiet cabin.
+VR094,L226,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/948438-cabin-on-lido-deck-ventura/,general (positive),positive,Liked the cabin enough to book again.
+VR095,,Lido deck forward cabins,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/948438-cabin-on-lido-deck-ventura/,motion,mixed,Felt a little extra movement high up forward.
+VR096,,Metropolis (Deck 17 aft),,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/948438-cabin-on-lido-deck-ventura/,motion,mixed,"Felt the most movement in Metropolis, aft."
+VR097,E421,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1973578-e-deck-ventura/,view,mixed,Partly obstructed view; cabin and position fine.
+VR098,E403,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1051741-ventura-restricted-view/,view,positive,No obstruction to the view.
+VR099,E730,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1252449-which-balcony-on-ventura/,general (positive),positive,Pleased with the cabin despite its aft position.
+VR100,A430,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1252449-which-balcony-on-ventura/,size,mixed,Liked the cabin but found the balcony smallish.
+VR101,D422,,2017-02-16,,2026-11-25,Cruise Community Forum,https://www.cruise-community.me.uk/viewtopic.php?start=25&t=856,noise,positive,Reports no noise from the stairs and lifts.
+VR102,C605,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1371623-what-is-the-worst-balcony-cabin-on-ventura/,noise,negative,"Constant droning noise day and night, possibly the funnels."
+VR103,C603,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1371623-what-is-the-worst-balcony-cabin-on-ventura/,noise,positive,Reports a quiet cabin.
+VR104,R410,,2013-09-09,,2026-11-25,Cruise Community Forum,https://cruise-community.me.uk/viewtopic.php?t=2215,noise,positive,Reports no noise from the deck above.
+VR105,,"Cabins 605-610 funnel white space (C, D, Riviera decks)",,2012-04-28,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1555342-ventura-cabin-d607-have-i-made-a-mistake/,noise,negative,Roaring noise from the funnel area between cabins 605 and 610.
+VR106,D114,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2811972-ventura-d-deck-cabin-question/,other,negative,Says they disliked the cabin on a long cruise.
+VR107,D114,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2811972-ventura-d-deck-cabin-question/,view,negative,"Windy balcony, dark cabin, bed far from window."
+VR108,C303,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2599384-accessible-balcony-cabins-on-ventura/,noise,positive,Reports a quiet cabin.
+VR109,C751,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1586599-ventura-riviera-suites/,view,negative,A beam on the balcony partly blocks the view.
+VR110,D732,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2299043-ventura-deluxe-cabin-condition/,size,positive,Says the cabin was well kept with a large balcony.
+VR111,D732,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1966367-ventura-deluxe-balcony-cabin-d732/,size,positive,"Says the balcony is larger than most, with a curve."
+VR112,P242,,2018-09-30,,2026-11-25,Cruise Community Forum,https://cruise-community.me.uk/viewtopic.php?t=7241,noise,positive,Reports a quiet cabin.
+VR113,P303,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2248228-choosing-cabins-on-the-azura/,noise,positive,Reports a quiet cabin.
+VR114,E721,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/1943929-ventura-inside-cabin-e716/,noise,positive,Reports no noise from Havana below.
+VR115,C501,,,,2026-11-25,Cruise Critic forum,https://boards.cruisecritic.com/topic/2194709-ventura-hb-grade-balcony/,view,positive,"Good midships position with a larger, overlooked balcony."
+VR117,E720,,,2015-03,2026-11-25,Cruise Critic member review,https://www.cruisecritic.co.uk/cruise/pando/ventura/reviews/274063,noise,positive,Reports a quiet cabin.
