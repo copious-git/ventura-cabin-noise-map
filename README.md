@@ -1,14 +1,14 @@
 # P&O Ventura cabin neighbour and noise map
 
 Author: InsideShips (insideships.com)
-Version: 1.0, 2 December 2026
+Version: 1.1, 3 December 2026 (1.0 was 2 December 2026)
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0). Credit InsideShips, insideships.com.
 
 InsideShips is independent and not affiliated with P&O Cruises.
 
 ## What it is
 
-An open table of 1,447 cabins on the cruise ship P&O Ventura. For each cabin it lists what sits directly above it, directly below it and next door on each side, the nearest lift banks, any public venue directly above or below, and how many public guest posts mention the cabin. A second table lists the 116 guest reports behind those counts, each with a link to the original post and a short paraphrase in our own words.
+An open table of 1,449 cabins on the cruise ship P&O Ventura. For each cabin it lists what sits directly above it, directly below it and next door on each side, the nearest lift banks, any public venue directly above or below, and how many public guest posts mention the cabin. A second table lists the 128 guest reports behind those counts, each with a link to the original post and a short paraphrase in our own words.
 
 It is meant for anyone choosing a cabin, writing about cabin noise, or studying how cruise ship layouts relate to guest experience. Every cabin row links to its page on InsideShips, for example the page for [cabin E730](https://insideships.com/ships/ventura/cabins/e730/).
 
@@ -16,15 +16,15 @@ It is meant for anyone choosing a cabin, writing about cabin noise, or studying 
 
 | File | Rows | What it holds |
 |---|---|---|
-| ventura_cabins.csv | 1,447 | One row per cabin |
-| ventura_guest_reports.csv | 116 | One row per guest report |
+| ventura_cabins.csv | 1,449 | One row per cabin |
+| ventura_guest_reports.csv | 129 | One row per guest report |
 | README.md | | This description |
 
 Both CSV files are UTF-8 with a header row, comma separated.
 
 ## Method
 
-**Cabins and positions.** Cabin numbers, deck, side, position band (forward, forward-midships, midships, mid-aft, aft), grade code and cabin type come from the official P&O Ventura deck plan, as redrawn by InsideShips for the [Ventura deck plans](https://insideships.com/ships/ventura/decks/). The cabin list holds 1,521 entries; 74 of them could not be matched to a cabin outline on the redrawn plan (most look like misread numbers, for example a 5 digit number on a deck that uses 3 digits) and are left out of this release.
+**Cabins and positions.** Cabin numbers, deck, side, position band (forward, forward-midships, midships, mid-aft, aft), grade code and cabin type come from the official P&O Ventura deck plan, as redrawn by InsideShips for the [Ventura deck plans](https://insideships.com/ships/ventura/decks/). The cabin list holds 1,521 entries; 74 of them could not be matched to a cabin outline on the redrawn plan (most look like misread numbers, for example a 5 digit number on a deck that uses 3 digits) and are left out of this release. Version 1.1 adds two cabins that are on the redrawn plan but missing from the site's cabin list: R407 (drawn in one outline with R403) and B756 (drawn in one outline with B748 to B754). Their above, below and venue cells are copied from the cabin they share an outline with, and they have no InsideShips page yet, so insideships_url is blank.
 
 **Above, below and next door.** For each cabin we take the centre of its outline on the redrawn plan. On the deck above and the deck below we find the nearest cabin or named area to that same point; if nothing is within 5% of the ship's length or beam, the cell is left blank ("nothing marked on our plan"). Next door forward and aft are the nearest cabins on the same deck in the same row, touching or within 3% of the ship's length. Ventura has no Deck 13, so the deck above Deck 12 is Deck 14. This is the same calculation the "Where it is" panel uses on each InsideShips cabin page, run on the site's own data as published on 1 December 2026.
 
@@ -34,7 +34,7 @@ Both CSV files are UTF-8 with a header row, comma separated.
 
 **Nearest lifts.** The two nearest lift banks (midships or aft), nearest first, as shown on each cabin page.
 
-**Guest reports.** Collected by hand from public posts on Cruise Critic forums, Cruise Critic member reviews, Cruise Community Forum and one personal blog, accessed on 25 November 2026. Each post was read, tagged with the cabin or area it describes, an issue category (noise, vibration, motion, view, size, smell, smoke, accessibility, other, or general praise) and a sentiment (positive, mixed, negative). Only reports we rated high or medium confidence are included (116 of 118). We do not reproduce any text from the posts: each row has a paraphrase of under 12 words in our own words and a link to the source.
+**Guest reports.** Collected by hand from public posts on Cruise Critic forums, Cruise Critic member reviews, Cruise Community Forum and one personal blog, accessed on 25 November 2026 (version 1.1 additions: see below). Each post was read, tagged with the cabin or area it describes, an issue category (noise, vibration, motion, view, size, smell, smoke, accessibility, other, or general praise) and a sentiment (positive, mixed, negative). Only reports we rated high or medium confidence are included (116 of 118). Version 1.1 (3 December 2026) adds 13 reports used in an InsideShips video, read on 22 and 25 November 2026: three readers quoted in a cruisemummy.co.uk article and six reader comments under it, one travel blog (theflashpacker.net), one YouTube video and one comment under it, and a second cabin (E730) named in a Cruise Critic post already in the table. The 2023 comment on vibration when manoeuvring names E725 and E729, so it has a row for each. We do not reproduce any text from the posts: each row has a paraphrase of under 12 words in our own words and a link to the source.
 
 **Counts in the cabin table.** guest_mentions_total counts every report that names the cabin. guest_noise_or_vibration_complaints counts noise or vibration reports with negative or mixed sentiment. guest_quiet_reports counts noise reports with positive sentiment (the guest says it was quiet).
 
@@ -61,6 +61,7 @@ Both CSV files are UTF-8 with a header row, comma separated.
 | guest_noise_or_vibration_complaints | Of those, noise or vibration reports that were negative or mixed |
 | guest_quiet_reports | Of those, noise reports saying the cabin was quiet |
 | insideships_url | The cabin's page on InsideShips |
+| row_source | "site cabin list" for cabins on the site's list; "plan only" for R407 and B756, which are on the redrawn plan but not the list, with the cabin whose outline their above, below, venue and lift cells were copied from |
 
 A blank cell means nothing is marked on our plan at that spot, or the value is not known.
 
@@ -82,18 +83,18 @@ A blank cell means nothing is marked on our plan at that spot, or the value is n
 
 ## Key findings
 
-1. Of 1,447 cabins, 397 (27%) have a public space directly above or directly below them on the plan.
-2. 252 cabins sit directly under a public space. 122 of these are balcony cabins: 81 on Riviera Deck (Deck 14) under Lido Deck spaces such as the whirlpool spas, The Beach House, Laguna Bar and the Waterside buffet, 39 on Lido Deck under the Sun Deck spa, gym and Breakers bar, and 2 on A Deck.
+1. Of 1,449 cabins, 398 (27%) have a public space directly above or directly below them on the plan.
+2. 253 cabins sit directly under a public space. 122 of these are balcony cabins: 81 on Riviera Deck (Deck 14) under Lido Deck spaces such as the whirlpool spas, The Beach House, Laguna Bar and the Waterside buffet, 39 on Lido Deck under the Sun Deck spa, gym and Breakers bar, and 2 on A Deck.
 3. 145 cabins sit directly above a public venue, and all of them are on [E Deck](https://insideships.com/ships/ventura/decks/e-deck/) (Deck 8), over the Promenade Deck. The largest groups are over the Arena Theatre (29), Havana (25), shops (19) and The Tamarind Club (19).
 4. The 25 cabins directly above Havana run from E709 to E734 at the aft end of E Deck. 13 of them are balcony cabins, 12 of those Superior Deluxe.
 5. 172 cabins carry the site's noisy venue warning (Havana, The Tamarind Club or the Arena Theatre on the deck above or below in the same zone).
-6. Of the 116 guest reports, 96 name a cabin (55 different cabins in this table) and 20 are about areas of the ship. 77 are about noise or vibration; 56 of all reports are positive, 37 negative and 23 mixed.
-7. E Deck has the most cabin level reports (25), followed by C Deck (16) and A Deck (14). E Deck also has the most noise or vibration complaints (8), then C Deck (7) and F Deck (6).
-8. [Cabin E730](https://insideships.com/ships/ventura/cabins/e730/), above Havana on the port side, has the most noise or vibration complaints of any cabin (4). In the same block, [E725](https://insideships.com/ships/ventura/cabins/e725/) and E721 on the starboard side each have 3 quiet reports and no complaints, and E720 on the port side has 2 quiet reports. Experience varies cabin to cabin over the same venue.
+6. Of the 129 guest reports, 109 name a cabin (63 different cabins in this table) and 20 are about areas of the ship. 87 are about noise or vibration; 62 of all reports are positive, 44 negative and 23 mixed.
+7. E Deck has the most cabin level reports (32), followed by C Deck (17) and A Deck (14). E Deck also has the most noise or vibration complaints (12), then C Deck (7).
+8. [Cabin E730](https://insideships.com/ships/ventura/cabins/e730/), above Havana on the port side, has the most noise or vibration complaints of any cabin (5). In the same block, [E725](https://insideships.com/ships/ventura/cabins/e725/) on the starboard side has 4 quiet reports and 1 report of vibration when the ship manoeuvres in port (a comment that also names E729), E721 has 3 quiet reports and no complaints, and E720 on the port side has 2 quiet reports. Experience varies cabin to cabin over the same venue.
 9. [Cabin C605](https://insideships.com/ships/ventura/cabins/c605/), mid-aft on C Deck, has 3 complaints of constant machinery type noise and no venue above or below it. A separate area report describes noise from the space between cabins 605 and 610 on C, D and Riviera decks.
 10. [Suite A750](https://insideships.com/ships/ventura/cabins/a750/), under the Terrace Pool, has 3 complaints (fans, deck chairs) and 3 quiet reports: the most mixed record in the data.
-11. For 1,088 cabins the nearest lift bank is midships; for 359 it is aft.
-12. Only 29 of the 116 reports carry a post date or sailing month, so most cannot be tied to a particular year.
+11. For 1,089 cabins the nearest lift bank is midships; for 360 it is aft.
+12. Only 37 of the 129 reports carry a post date or sailing month, so most cannot be tied to a particular year.
 
 ## Limitations
 
@@ -118,6 +119,6 @@ A blank cell means nothing is marked on our plan at that spot, or the value is n
 
 ## How to cite
 
-InsideShips (2026). P&O Ventura cabin neighbour and noise map, version 1.0. insideships.com. Licensed CC BY 4.0.
+InsideShips (2026). P&O Ventura cabin neighbour and noise map, version 1.1. insideships.com. Licensed CC BY 4.0.
 
 InsideShips is independent and not affiliated with P&O Cruises. P&O Cruises and Ventura are names of their owners, used here only to identify the ship.
